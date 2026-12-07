@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ayesh — Feel Every Beat. Live the Sound.</title>
+  <meta name="claude:search" content="A landing page for premium wireless Bluetooth headphones in a warm cream and rose-gold palette. An animated hero shows a character picking up the headphones, pairing them with a phone and playing a song, with a playable in-browser beat, an EQ demo, a product shop with colour finishes, reviews, FAQ and a vertical promo film. Similar to a product launch or e-commerce hero site for audio gear." />
+  <meta name="description" content="Premium wireless headphones. Adaptive noise cancellation, 40-hour battery and hi-fi sound with deep bass." />
+  <meta name="theme-color" content="#f3ebe4" />
+  <meta property="og:title" content="Ayesh — Feel Every Beat. Live the Sound." />
+  <meta property="og:description" content="Premium wireless headphones with adaptive ANC, 40H battery and hi-fi sound." />
+  <meta property="og:image" content="assets/media/promo-poster.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231d1916'/%3E%3Cg fill='%23e0a985'%3E%3Crect x='7' y='12' width='3' height='8' rx='1.5'/%3E%3Crect x='12' y='8' width='3' height='16' rx='1.5'/%3E%3Crect x='17' y='5' width='3' height='22' rx='1.5'/%3E%3Crect x='22' y='10' width='3' height='12' rx='1.5'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="preload" href="assets/fonts/pjs-800.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/pjs-500.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ Intro loader ============ -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__mark">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="loader__word">Ayesh</div>
+  </div>
+
+  <!-- ============ Navigation ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a href="#top" class="logo" aria-label="Ayesh home">
+        <span class="logo__bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="logo__word">Ayesh</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <span class="nav__pill" aria-hidden="true"></span>
+        <a href="#top" class="is-active" data-spy="top">Home</a>
+        <a href="#features" data-spy="features">Features</a>
+        <a href="#sound" data-spy="sound">Sound</a>
+        <a href="#reviews" data-spy="reviews">Reviews</a>
+        <a href="#about" data-spy="about">About</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="nav__cart" type="button" aria-label="Cart, 0 items" data-cart-btn>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 12H7L6 7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 9V6a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span class="nav__cart-count" data-cart-count>0</span>
+        </button>
+        <a href="#shop" class="btn-shop magnetic">
+          <span>Shop Now</span>
+          <span class="btn-shop__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu" data-burger>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav__progress" aria-hidden="true"><span data-progress></span></div>
+  </header>
+
+  <!-- Full-screen menu -->
+  <div class="menu" id="menu" aria-hidden="true" data-menu>
+    <div class="menu__bg"></div>
+    <div class="menu__inner">
+      <nav class="menu__links" aria-label="Menu">
+        <a href="#top"><span>01</span>Home</a>
+        <a href="#features"><span>02</span>Features</a>
+        <a href="#sound"><span>03</span>Sound</a>
+        <a href="#film"><span>04</span>The Film</a>
+        <a href="#shop"><span>05</span>Shop</a>
+        <a href="#reviews"><span>06</span>Reviews</a>
+        <a href="#about"><span>07</span>About</a>
+      </nav>
+      <div class="menu__side">
+        <div class="menu__product" data-art="menu"></div>
+        <p class="menu__tag">Wireless Pro — Sandstone</p>
+        <p class="menu__price">$249 <s>$299</s></p>
+        <div class="menu__socials">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <canvas class="hero__waves" aria-hidden="true" data-waves></canvas>
+
+      <div class="hero__grid container">
+        <div class="hero__copy">
+          <div class="badge" data-hero-in>
+            <span class="badge__pill">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h2m3-5v10m4-13v16m4-11v6m4-3h1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Premium Sound Experience
+            </span>
+            <span class="badge__wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="line"><span class="word">Feel</span> <span class="word">Every</span></span>
+            <span class="line"><span class="word">Beat.</span> <span class="word">Live</span> <span class="word">the</span></span>
+            <span class="line"><span class="word word--accent">Sound.</span></span>
+          </h1>
+
+          <p class="hero__lead" data-hero-in>High-quality headphones designed for those who love clarity, comfort, and deep bass.</p>
+
+          <div class="hero__cta" data-hero-in>
+            <a href="#features" class="btn btn--dark magnetic">Explore Now
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button type="button" class="btn btn--ghost magnetic" data-open-film>
+              <span class="btn__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span>
+              Watch Video
+            </button>
+          </div>
+        </div>
+
+        <!-- Animated scene -->
+        <div class="hero__stage" data-stage>
+          <svg class="stage" viewBox="0 0 600 660" role="img" aria-labelledby="stageTitle stageDesc" data-stage-svg>
+            <title id="stageTitle">Wireless headphones scene</title>
+            <desc id="stageDesc">A listener walks in, picks up the wireless headphones from a stone, pairs them with a phone over Bluetooth, puts them on and starts playing music.</desc>
+          </svg>
+
+          <!-- Phone UI callout -->
+          <div class="phone-ui" aria-live="polite" data-phone-ui>
+            <div class="phone-ui__notch"></div>
+            <div class="phone-ui__status"><span>9:41</span><span class="phone-ui__icons">●●● ▮</span></div>
+            <div class="phone-ui__screen phone-ui__screen--bt" data-screen="bt">
+              <div class="pu-title">Bluetooth</div>
+              <div class="pu-toggle"><span>Bluetooth</span><i class="is-on"></i></div>
+              <div class="pu-label" data-bt-label>Searching for devices<span class="dots"></span></div>
+              <div class="pu-device" data-bt-device>
+                <span class="pu-device__icon"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="3" y="13" width="5" height="7" rx="2" fill="currentColor"/><rect x="16" y="13" width="5" height="7" rx="2" fill="currentColor"/></svg></span>
+                <span class="pu-device__name">Wireless Pro<small data-bt-state>Tap to connect</small></span>
+                <span class="pu-device__check" data-bt-check><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              </div>
+              <div class="pu-battery" data-bt-battery><span>Battery</span><b>100%</b><i><em></em></i></div>
+            </div>
+            <div class="phone-ui__screen phone-ui__screen--np" data-screen="np">
+              <div class="pu-art"><span class="pu-art__disc"></span><span class="pu-art__eq"><i></i><i></i><i></i><i></i><i></i></span></div>
+              <div class="pu-song">Golden Hour Glow</div>
+              <div class="pu-artist">Late Night Sessions</div>
+              <div class="pu-progress"><i data-np-progress></i></div>
+              <div class="pu-times"><span data-np-time>0:00</span><span>3:24</span></div>
+              <div class="pu-controls">
+                <span>⏮</span>
+                <button type="button" class="pu-play" data-np-play aria-label="Play"><svg viewBox="0 0 24 24"><path class="i-play" d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/><g class="i-pause"><rect x="7" y="5" width="3.5" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="3.5" height="14" rx="1" fill="currentColor"/></g></svg></button>
+                <span>⏭</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stage-chip" data-stage-chip><span class="stage-chip__dot"></span><span data-stage-chip-text>Wireless Pro</span></div>
+
+          <div class="stage-controls">
+            <button type="button" class="stage-btn" data-sound-toggle aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z" fill="currentColor"/><path class="wave-on" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="wave-off" d="m16 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <span data-sound-label>Sound off</span>
+            </button>
+            <button type="button" class="stage-btn" data-replay aria-label="Replay the scene">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Replay</span>
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero__cards" aria-label="Highlights">
+          <article class="fcard" data-card="anc">
+            <span class="fcard__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h2m3-5v10m4-13v16m4-11v6m4-3h1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <h3>Noise Cancellation</h3>
+            <p>Block the noise. Feel the music.</p>
+            <span class="fcard__status" data-card-status>ANC ready</span>
+          </article>
+          <article class="fcard" data-card="battery">
+            <span class="fcard__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="16" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M21 10.5v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m11.5 8.8-2.3 3.6h3l-2 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>40H Battery Life</h3>
+            <p>Music that stays with you all day.</p>
+            <span class="fcard__status" data-card-status>40 hours</span>
+          </article>
+          <article class="fcard" data-card="hifi">
+            <span class="fcard__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.5v5h3l4 3.5v-12L8 9.5H5Z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3>Hi-Fi Sound Quality</h3>
+            <p>Crystal clear audio in every detail.</p>
+            <span class="fcard__status" data-card-status>LDAC Hi-Res</span>
+          </article>
+        </aside>
+      </div>
+
+      <div class="container">
+        <div class="hero__bar" data-hero-bar>
+          <div class="loved">
+            <div class="avatars" aria-hidden="true">
+              <span style="--a:#c98c69;--b:#7d4a32">AK</span>
+              <span style="--a:#e6c2a8;--b:#a7735a">TM</span>
+              <span style="--a:#8c6a5a;--b:#3e2b22">JO</span>
+            </div>
+            <div class="loved__txt">
+              <small>Loved by</small>
+              <strong><span data-count="10" data-suffix="K+">10K+</span> Users</strong>
+              <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            </div>
+          </div>
+          <ul class="perks">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="3" y="13" width="5" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="16" y="13" width="5" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Deep Bass</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Zm0 0 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Ultra Comfort</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10-5 4V3l5 4L7 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Wireless</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <section class="marquee" aria-label="Highlights ticker">
+      <div class="marquee__track" data-marquee>
+        <span>Adaptive ANC</span><i>✦</i><span>40H Battery</span><i>✦</i><span>Hi-Res LDAC</span><i>✦</i><span>Deep Bass</span><i>✦</i><span>Memory Foam</span><i>✦</i><span>Bluetooth 5.3</span><i>✦</i><span>Spatial Audio</span><i>✦</i>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section features" id="features">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow">Features</span>
+          <h2 class="section__title">Designed around <em>how you listen.</em></h2>
+          <p class="section__lead">Every detail of these headphones is tuned for long sessions, loud cities and quiet moments, so all you notice is the music.</p>
+        </header>
+
+        <div class="bento">
+          <article class="tile tile--anc" data-reveal>
+            <div class="tile__head">
+              <h3>Adaptive Noise Cancellation</h3>
+              <p>Six mics read the room 50,000 times a second and cancel up to 98% of outside noise.</p>
+            </div>
+            <canvas class="anc-canvas" data-anc-canvas aria-hidden="true"></canvas>
+            <div class="anc-switch">
+              <span>Outside noise</span>
+              <button type="button" class="switch" role="switch" aria-checked="false" data-anc-toggle aria-label="Toggle noise cancellation demo"><i></i></button>
+              <span class="anc-switch__state" data-anc-state>ANC off</span>
+            </div>
+          </article>
+
+          <article class="tile tile--battery" data-reveal>
+            <div class="battery" aria-hidden="true"><div class="battery__fill" data-battery-fill></div><span class="battery__cap"></span></div>
+            <div class="tile__num"><span data-count="40">0</span><small>H</small></div>
+            <h3>All-week battery</h3>
+            <p>5 minutes of charge gives you 4 hours of play.</p>
+          </article>
+
+          <article class="tile tile--bt" data-reveal>
+            <div class="bt-viz" aria-hidden="true">
+              <span class="bt-dev">📱</span>
+              <span class="bt-arc"><i></i><i></i><i></i></span>
+              <span class="bt-hp" data-art="bt"></span>
+              <span class="bt-arc bt-arc--r"><i></i><i></i><i></i></span>
+              <span class="bt-dev">💻</span>
+            </div>
+            <h3>Multipoint Bluetooth 5.3</h3>
+            <p>Switch between phone and laptop without re-pairing.</p>
+          </article>
+
+          <article class="tile tile--eq" data-reveal>
+            <div class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <h3>Hi-Res Audio</h3>
+            <p>40mm beryllium drivers from 4Hz to 40kHz.</p>
+          </article>
+
+          <article class="tile tile--comfort" data-reveal>
+            <div class="cushion" aria-hidden="true"><span></span></div>
+            <h3>Cloud-soft comfort</h3>
+            <p>Memory foam cushions and 248g of balanced weight. Press the cushion.</p>
+          </article>
+
+          <article class="tile tile--touch" data-reveal>
+            <div class="touch" aria-hidden="true">
+              <span class="touch__pad"><i class="touch__dot"></i></span>
+              <ul class="touch__list"><li class="is-on">Swipe up: volume</li><li>Double tap: play</li><li>Hold: assistant</li></ul>
+            </div>
+            <h3>Touch controls</h3>
+            <p>Swipe, tap and hold on the cup. No buttons to hunt for.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOUND ============ -->
+    <section class="section sound" id="sound">
+      <div class="sound__glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section__head section__head--light" data-reveal>
+          <span class="eyebrow eyebrow--light">Sound</span>
+          <h2 class="section__title">Hear the <em>difference.</em></h2>
+          <p class="section__lead">Pick a sound profile and hear it change. The EQ adapts in real time.</p>
+        </header>
+
+        <div class="sound__grid">
+          <div class="eq-panel" data-reveal>
+            <div class="eq-tabs" role="tablist" aria-label="Sound profiles">
+              <button role="tab" aria-selected="true" class="is-active" data-profile="bass">Deep Bass</button>
+              <button role="tab" aria-selected="false" data-profile="balanced">Balanced</button>
+              <button role="tab" aria-selected="false" data-profile="vocal">Vocal</button>
+              <button role="tab" aria-selected="false" data-profile="studio">Studio</button>
+            </div>
+            <div class="eq-graph">
+              <svg viewBox="0 0 600 260" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="eqFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0a985" stop-opacity=".45"/><stop offset="1" stop-color="#e0a985" stop-opacity="0"/></linearGradient>
+                  <linearGradient id="eqStroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3c8a8"/><stop offset=".5" stop-color="#e0a985"/><stop offset="1" stop-color="#ad6a44"/></linearGradient>
+                </defs>
+                <g class="eq-grid"><line x1="0" y1="65" x2="600" y2="65"/><line x1="0" y1="130" x2="600" y2="130"/><line x1="0" y1="195" x2="600" y2="195"/><line x1="150" y1="0" x2="150" y2="260"/><line x1="300" y1="0" x2="300" y2="260"/><line x1="450" y1="0" x2="450" y2="260"/></g>
+                <path class="eq-area" data-eq-area fill="url(#eqFill)"/>
+                <path class="eq-line" data-eq-line fill="none" stroke="url(#eqStroke)" stroke-width="3.5" stroke-linecap="round"/>
+                <g data-eq-knobs></g>
+              </svg>
+              <div class="eq-axis"><span>20Hz</span><span>200Hz</span><span>2kHz</span><span>20kHz</span></div>
+            </div>
+            <div class="eq-foot">
+              <p class="eq-desc" data-eq-desc>Sub-bass lift for beats you feel in your chest.</p>
+              <button type="button" class="btn btn--copper magnetic" data-eq-play>
+                <span class="btn__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="i-play" d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/><g class="i-pause"><rect x="7" y="5" width="3.5" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="3.5" height="14" rx="1" fill="currentColor"/></g></svg></span>
+                <span data-eq-play-label>Play demo</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="anatomy" data-reveal>
+            <div class="anatomy__art" data-art="anatomy"></div>
+            <button type="button" class="hotspot" style="--x:18%;--y:22%" data-tip="Protein-leather band with memory foam"><span>+</span></button>
+            <button type="button" class="hotspot" style="--x:78%;--y:30%" data-tip="Rose-gold aluminium yokes"><span>+</span></button>
+            <button type="button" class="hotspot" style="--x:86%;--y:84%" data-tip="40mm beryllium drivers"><span>+</span></button>
+            <button type="button" class="hotspot" style="--x:22%;--y:66%" data-tip="Six mics with AI voice pickup"><span>+</span></button>
+            <div class="hotspot-tip" data-hotspot-tip role="status"></div>
+          </div>
+        </div>
+
+        <dl class="specs" data-reveal>
+          <div><dt>Frequency</dt><dd>4Hz – 40kHz</dd></div>
+          <div><dt>Drivers</dt><dd>40mm beryllium</dd></div>
+          <div><dt>Battery</dt><dd>40H (ANC on)</dd></div>
+          <div><dt>Charging</dt><dd>USB-C fast charge</dd></div>
+          <div><dt>Weight</dt><dd>248g</dd></div>
+          <div><dt>Codecs</dt><dd>LDAC · AAC · SBC</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ FILM ============ -->
+    <section class="section film" id="film">
+      <div class="container film__grid">
+        <div class="film__phone" data-reveal>
+          <div class="phone-frame">
+            <video class="film__video" data-film-inline src="assets/media/ayesh-promo.mp4" poster="assets/media/promo-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <button type="button" class="film__unmute" data-film-unmute aria-label="Turn sound on">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z" fill="currentColor"/><path d="m16 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              Tap for sound
+            </button>
+          </div>
+        </div>
+        <div class="film__copy" data-reveal>
+          <span class="eyebrow">The Film</span>
+          <h2 class="section__title">30 seconds. <em>Every beat.</em></h2>
+          <p class="section__lead">Our launch film, made for the feed: kinetic type, beat-synced cuts and a voice that pulls you in. Vertical for Reels, TikTok and Shorts.</p>
+          <ul class="film__list">
+            <li><b>9:16</b> vertical master, 1080 × 1920</li>
+            <li><b>VO</b> warm female narration</li>
+            <li><b>CC</b> burned-in captions for silent autoplay</li>
+          </ul>
+          <div class="film__cta">
+            <button type="button" class="btn btn--dark magnetic" data-open-film>
+              <span class="btn__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span>
+              Watch with sound
+            </button>
+            <a class="btn btn--ghost" href="assets/media/ayesh-promo.mp4" download>Download film</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHOP ============ -->
+    <section class="section shop" id="shop">
+      <div class="container shop__grid">
+        <div class="shop__visual" data-reveal>
+          <div class="shop__halo" aria-hidden="true"></div>
+          <div class="shop__art" data-shop-art></div>
+          <div class="shop__name" data-shop-finish>Sandstone</div>
+        </div>
+        <div class="shop__panel" data-reveal>
+          <span class="eyebrow">Shop</span>
+          <h2 class="section__title">Choose your <em>finish.</em></h2>
+          <div class="price"><strong>$249</strong><s>$299</s><span class="price__tag">Launch offer, save $50</span></div>
+          <div class="swatches" role="radiogroup" aria-label="Finish">
+            <button type="button" role="radio" aria-checked="true" class="swatch is-active" data-finish="sandstone" style="--c1:#f1e6dc;--c2:#a38c7c"><span></span>Sandstone</button>
+            <button type="button" role="radio" aria-checked="false" class="swatch" data-finish="midnight" style="--c1:#5b5350;--c2:#151211"><span></span>Midnight</button>
+            <button type="button" role="radio" aria-checked="false" class="swatch" data-finish="rose" style="--c1:#fbe4dc;--c2:#b9786a"><span></span>Rosé</button>
+          </div>
+          <ul class="checks">
+            <li>Adaptive ANC with Transparency mode</li>
+            <li>40-hour battery, USB-C fast charge</li>
+            <li>Premium travel case included</li>
+          </ul>
+          <div class="shop__buy">
+            <div class="qty" aria-label="Quantity">
+              <button type="button" data-qty="-1" aria-label="Decrease quantity">−</button>
+              <output data-qty-val>1</output>
+              <button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="btn btn--dark btn--wide magnetic" data-add-cart>Add to cart
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="assure">
+            <span>🚚 Free shipping</span><span>🛡 2-year warranty</span><span>↩ 30-day returns</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <header class="section__head reviews__head" data-reveal>
+          <div>
+            <span class="eyebrow">Reviews</span>
+            <h2 class="section__title">Listeners <em>can't stop.</em></h2>
+          </div>
+          <div class="rating">
+            <strong>4.9</strong>
+            <div><span class="stars">★★★★★</span><small>from 2,400+ verified reviews</small></div>
+          </div>
+        </header>
+      </div>
+      <div class="rv-rows">
+        <div class="rv-row" data-rv-row="1"></div>
+        <div class="rv-row rv-row--rev" data-rv-row="2"></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__copy" data-reveal>
+          <span class="eyebrow">About</span>
+          <h2 class="section__title">Born from a <em>love of music.</em></h2>
+          <p class="section__lead">Ayesh started with a simple frustration: premium sound shouldn't feel heavy, cold or complicated. So we built headphones that feel like a favourite sweater and sound like the studio.</p>
+          <p class="about__sig">— The Ayesh team</p>
+        </div>
+        <div class="stats" data-reveal>
+          <div class="stat"><strong><span data-count="10">0</span>K+</strong><span>Happy listeners</span></div>
+          <div class="stat"><strong><span data-count="40">0</span>H</strong><span>Battery life</span></div>
+          <div class="stat"><strong><span data-count="98">0</span>%</strong><span>Noise reduced</span></div>
+          <div class="stat"><strong><span data-count="24">0</span></strong><span>Countries shipped</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__grid">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section__title">Good <em>questions.</em></h2>
+        </header>
+        <div class="faq__list" data-reveal>
+          <details open><summary>How long does the battery really last?</summary><p>Up to 40 hours with ANC on and 55 hours with it off. A 5-minute charge over USB-C gives you around 4 hours of playback.</p></details>
+          <details><summary>Do they work with iPhone and Android?</summary><p>Yes. They pair with any Bluetooth device and supports AAC for iPhone and LDAC Hi-Res for Android.</p></details>
+          <details><summary>Can I take calls with them?</summary><p>Six beamforming mics with AI voice pickup keep your voice clear, even on busy streets.</p></details>
+          <details><summary>What's in the box?</summary><p>Wireless Pro headphones, a premium travel case, a USB-C cable and a 3.5mm audio cable for wired listening.</p></details>
+          <details><summary>What if they're not for me?</summary><p>Every order includes free shipping, 30-day returns and a 2-year warranty.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta-wrap">
+      <div class="container">
+        <div class="cta" data-reveal>
+          <div class="cta__art" data-art="cta" aria-hidden="true"></div>
+          <div class="cta__copy">
+            <h2>Your music deserves <em>better.</em></h2>
+            <p>Get early access to drops, sessions and 10% off your first order.</p>
+            <form class="signup" data-signup novalidate>
+              <label class="sr-only" for="email">Email address</label>
+              <input id="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+              <button type="submit" class="btn btn--copper">Join the list</button>
+            </form>
+            <p class="signup__msg" data-signup-msg role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="logo logo--light" aria-label="Ayesh home">
+          <span class="logo__bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="logo__word">Ayesh</span>
+        </a>
+        <p>Feel every beat. Live the sound.</p>
+      </div>
+      <nav class="footer__col" aria-label="Shop"><h4>Shop</h4><a href="#shop">Wireless Pro</a><a href="#shop">Finishes</a><a href="#shop">Accessories</a></nav>
+      <nav class="footer__col" aria-label="Company"><h4>Company</h4><a href="#about">About</a><a href="#film">The Film</a><a href="#reviews">Reviews</a></nav>
+      <nav class="footer__col" aria-label="Support"><h4>Support</h4><a href="#faq">FAQ</a><a href="#faq">Warranty</a><a href="#faq">Shipping</a></nav>
+    </div>
+    <div class="container footer__base">
+      <span>© <span data-year>2026</span> Ayesh Audio. All rights reserved.</span>
+      <span>Designed with sound in mind.</span>
+    </div>
+  </footer>
+
+  <!-- Film modal -->
+  <div class="modal" data-modal aria-hidden="true" role="dialog" aria-modal="true" aria-label="Ayesh launch film">
+    <div class="modal__bg" data-modal-close></div>
+    <div class="modal__box">
+      <button type="button" class="modal__close" data-modal-close aria-label="Close film">✕</button>
+      <video class="modal__video" data-film-modal src="assets/media/ayesh-promo.mp4" poster="assets/media/promo-poster.jpg" controls playsinline preload="none"></video>
+    </div>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/art.js"></script>
+  <script src="assets/js/audio.js"></script>
+  <script src="assets/js/hero-scene.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

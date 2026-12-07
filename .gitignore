@@ -1,0 +1,7 @@
+# Promo build intermediates (regenerate with tools/build_promo_audio.py)
+promo/build/
+# Local Python env for the voiceover tool
+ttsenv/
+__pycache__/
+node_modules/
+.DS_Store

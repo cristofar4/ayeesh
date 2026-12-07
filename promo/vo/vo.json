@@ -1,0 +1,101 @@
+{
+ "voice": "af_heart",
+ "sr": 24000,
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Your headphones have been lying to you.",
+   "dur": 1.69,
+   "pauses": []
+  },
+  {
+   "key": "feel",
+   "text": "This is what music is supposed to feel like.",
+   "dur": 2.28,
+   "pauses": []
+  },
+  {
+   "key": "meet",
+   "text": "Meet your new favourite headphones.",
+   "dur": 1.65,
+   "pauses": []
+  },
+  {
+   "key": "anc",
+   "text": "One tap, and the whole world goes quiet.",
+   "dur": 2.15,
+   "pauses": [
+    [
+     0.52,
+     0.74
+    ]
+   ]
+  },
+  {
+   "key": "battery",
+   "text": "Forty hours of battery. A whole week, on one charge.",
+   "dur": 3.01,
+   "pauses": [
+    [
+     1.19,
+     1.52
+    ]
+   ]
+  },
+  {
+   "key": "hifi",
+   "text": "Crystal clear highs, and bass you can actually feel.",
+   "dur": 2.83,
+   "pauses": [
+    [
+     1.11,
+     1.37
+    ]
+   ]
+  },
+  {
+   "key": "comfort",
+   "text": "So soft, you'll forget you're even wearing them.",
+   "dur": 2.18,
+   "pauses": [
+    [
+     0.67,
+     0.84
+    ]
+   ]
+  },
+  {
+   "key": "proof",
+   "text": "Over ten thousand listeners already made the switch.",
+   "dur": 2.81,
+   "pauses": [
+    [
+     1.44,
+     1.71
+    ]
+   ]
+  },
+  {
+   "key": "cta",
+   "text": "Feel every beat. Live the sound.",
+   "dur": 1.91,
+   "pauses": [
+    [
+     0.84,
+     1.05
+    ]
+   ]
+  },
+  {
+   "key": "link",
+   "text": "Tap the link, and get yours today.",
+   "dur": 1.82,
+   "pauses": [
+    [
+     0.64,
+     0.8
+    ]
+   ]
+  }
+ ]
+}
